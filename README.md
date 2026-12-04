@@ -3,7 +3,7 @@
 # CTB Network — Foundation
 **Founded under the name Nexus.Zero · Security first · Verify the code**
 
-CTB is a pre-mainnet independent Layer 1 blockchain project. This repository contains its initial public design documents and a tested supply arithmetic reference, not a functioning blockchain or wallet.
+CTB is a pre-mainnet independent Layer 1 blockchain project. This repository contains its initial public design documents, a supply arithmetic reference and an experimental local proof-of-work block validator. It is not a production blockchain or wallet.
 
 | Specification | Design target |
 |---|---|
@@ -18,7 +18,7 @@ CTB is a pre-mainnet independent Layer 1 blockchain project. This repository con
 ## Project status
 - Completed in this release: initial public documentation and reference supply arithmetic.
 - Existing Pioneer program: off-chain reward accounting, not blockchain mining.
-- Development roadmap: CTB Core, TITAN, wallet, testnet, independent audit, migration and mainnet. None of these is delivered by this repository.
+- Development roadmap: CTB Core, TITAN, wallet, testnet, independent audit, migration and mainnet. Core development has begun with a local-only prototype; the full network, RandomX, transfers and mainnet are not delivered.
 
 ## Documents
 [Technical design](WHITEPAPER.md) · [Roadmap](ROADMAP.md) · [Supply policy](TOKENOMICS.md) · [Security](SECURITY.md) · [Manifesto](MANIFESTO.md) · [Founder](FOUNDER.md) · [Türkçe](docs/README.tr.md)
@@ -39,3 +39,11 @@ No guaranteed price, returns or absolute security. Technical claims require repr
 - [Pioneer platform and media](docs/PIONEER.md)
 
 Run reference tests: `python -m unittest discover -s reference -v`.
+
+## Core development — 0.0.1
+[Local proof-of-work prototype](devnet/README.md): real hash search and local subsidy-only block validation using a temporary SHA-256d development backend. No real-value coins or network deployment.
+
+```sh
+python -m devnet --blocks 3
+python -m unittest discover -s devnet/tests -v
+```

@@ -5,7 +5,8 @@ Mainnet target: **17 June 2027** (conditional on security and readiness).
 | Milestone | Status | Acceptance evidence |
 |---|---|---|
 | Foundation documentation | Completed | Documents in this release |
-| Core consensus specification | Roadmap | Reviewed specification and test vectors |
+| Local PoW block prototype | In Development | Source in devnet/ and automated tests |
+| Core consensus specification | In Development | Reviewed specification and test vectors |
 | RandomX integration | Roadmap | Deterministic cross-platform validation and benchmarks |
 | Supply rules | Roadmap | Boundary tests, independent review |
 | Quantum Shield | Roadmap | Reviewed cryptography and resource limits |
