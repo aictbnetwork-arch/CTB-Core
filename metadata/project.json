@@ -1,0 +1,23 @@
+{
+  "name": "CTB Network",
+  "symbol": "CTB",
+  "founder": "Nexus.Zero",
+  "status": "pre-mainnet",
+  "networkType": "proposed-independent-layer-1",
+  "website": "https://golddtrader.com/ctbnetwork/mining/",
+  "repository": "https://github.com/aictbnetwork-arch/CTB-Core",
+  "social": {
+    "x": "https://x.com/CTBNETWORKK",
+    "telegram": "https://t.me/goldtradeofficall"
+  },
+  "proposedMaximumSupply": 85000000,
+  "pioneerAllocation": 30000000,
+  "powAllocation": 55000000,
+  "mainnetTarget": "2027-06-17",
+  "mainnetLive": false,
+  "contractAddress": null,
+  "explorer": null,
+  "rpc": null,
+  "genesisHash": null,
+  "verifiedCirculatingSupply": null
+}
