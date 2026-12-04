@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sql
+*.sqlite*
+wallet.dat
+config.local.*
+secrets/
+backups/
+node_modules/
+build/
