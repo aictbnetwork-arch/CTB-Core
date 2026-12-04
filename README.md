@@ -47,3 +47,6 @@ Run reference tests: `python -m unittest discover -s reference -v`.
 python -m devnet --blocks 3
 python -m unittest discover -s devnet/tests -v
 ```
+
+## CTB TITAN Miner — developer preview
+[Source code and usage](miner/README.md): opt-in local CPU miner, real measured hash rate, bounded sessions, three duty-cycle modes and a desktop dashboard. No real CTB rewards, native RandomX or public network yet.

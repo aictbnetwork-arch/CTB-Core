@@ -1,0 +1,25 @@
+name: CTB TITAN Miner tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  miner:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s miner/tests -v
+      - run: python -m miner
+      - run: python -m miner --start --mode eco --seconds 3 --max-blocks 1
+      - run: python -m py_compile miner/desktop.py
