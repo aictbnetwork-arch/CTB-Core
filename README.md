@@ -31,6 +31,9 @@ CTB is an independent SHA-256d Proof-of-Work Layer 1 blockchain. The early produ
 | [System architecture](docs/ARCHITECTURE.md) | Diagrams of native mining, wallet, nodes, ledger, supply and installed V7 modules |
 | [CTB vs Bitcoin](docs/BITCOIN-COMPARISON.md) | Detailed technical comparison, logos and architecture diagrams |
 | [Türkçe](docs/README.tr.md) | Turkish project overview |
+| [Trust Wallet integration dossier](integrations/trust-wallet/README.md) | Native-chain preliminary inquiry and documentation |
+| [CoinMarketCap listing dossier](integrations/coinmarketcap/README.md) | Prepared preview-listing information |
+| [Public integration record](docs/INTEGRATIONS.md) | Application preparation and outreach |
 
 ```mermaid
 flowchart LR
