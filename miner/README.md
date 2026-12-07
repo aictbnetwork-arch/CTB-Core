@@ -1,4 +1,6 @@
-# CTB TITAN Miner — developer preview 0.0.1
+# Historical CTB TITAN Miner — developer preview 0.0.1
+
+> This is the original experimental miner source. The separate Windows production Solo Mining application has demonstrated native SHA-256d block production, including blocks 605–606 after CTBV7 deployment. See [current milestones](../ROADMAP.md). This historical preview is not the production installer.
 
 Local development only. This is opt-in CPU proof-of-work against the existing local CTB block prototype. It does not connect to a real network, generate transferable CTB, use wallet keys or send funds. No installer or Android/iOS app is delivered.
 
