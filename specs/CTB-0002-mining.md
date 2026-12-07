@@ -1,22 +1,28 @@
-# CTB-0002: Native mining design
-Status: Proposed. No mainnet miner is released.
+# CTB-0002: Native mining — implementation record
 
-## Real proof of work
-A miner obtains a candidate block from an independently validating node, hashes its canonical header with the agreed PoW algorithm and submits a candidate meeting the network target. All full nodes must validate the result and block transactions independently. Only accepted on-chain subsidy-bearing blocks create mining issuance. Fees are transfers, not additional issuance.
+**Updated 7 December 2026.**
 
-RandomX is a candidate, not a finalized algorithm. Evaluate the upstream library at a reviewed immutable revision, document seed selection and activation, verify full/light modes, test CPU architectures and benchmark memory, verification time and hashpower concentration. Never change RandomX parameters silently.
+## Completed milestones
 
-## Interfaces to implement
-- Node block template interface: previous block, transaction commitments, target, timestamp bounds, PoW seed, version, height and permitted coinbase value.
-- Candidate block submission with explicit validation errors.
-- Solo miner: explicit opt-in, configurable CPU threads, pause/stop, hash rate, rejected/accepted blocks and thermal/resource warnings.
-- Pool protocol: independently validate templates, distinguish share targets from network target, reject stale or duplicate shares, document transparent payouts and fees.
-- Monitoring: observed node data only, no fabricated hash rate or accepted blocks.
+The production network uses SHA-256d. Windows Solo Mining and native block production have been demonstrated in project reports. The three V7 nodes returned next block 605 and a 25 CTB subsidy; the network subsequently advanced to height 606 with 50 additional CTB and matching chain tips.
 
-BIP 22/23 are design references, not claims of compatibility:
+A miner requests a candidate block from a node, searches nonces for a hash meeting the network target, and submits a candidate for validation. Accepted subsidy-bearing blocks create native mining issuance; fees transfer existing coins.
+
+[Completed milestone evidence](../ROADMAP.md) · [System architecture](../docs/ARCHITECTURE.md)
+
+## Original interface and acceptance requirements
+
+- Block template: previous block, commitments, target, timestamp bounds, version, height and permitted coinbase value.
+- Candidate submission with explicit validation errors.
+- Solo mining: informed opt-in, CPU controls, pause/stop, measured hash rate, acceptance and resource warnings.
+- Pool protocol: independent templates, distinct share/network targets, stale/duplicate-share rejection, transparent payouts and fees.
+- Monitoring from observed data, never fabricated hash rates or blocks.
+- Known-answer tests, target boundaries, invalid header rejection, independent agreement, reorg/difficulty stress tests and subsidy accounting.
+
+The original RandomX candidate is research rather than the deployed algorithm. BIP22/23 are design references, not compatibility claims. Full pool and mobile acceptance are separate from native Solo Mining.
+
 https://github.com/bitcoin/bips/blob/master/bip-0022.mediawiki
 https://github.com/bitcoin/bips/blob/master/bip-0023.mediawiki
 https://github.com/tevador/RandomX
 
-## Acceptance evidence
-Known-answer hash tests; boundary tests for target comparisons; invalid seed/header rejection; independent nodes agree on valid/invalid blocks; reorganization and difficulty stress tests; measurable CPU performance; verified subsidy accounting. Public testnet before real-value mining. Never run mining on visitors' devices without their informed permission.
+Never mine on a visitor's device without informed permission.
