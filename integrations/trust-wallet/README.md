@@ -10,7 +10,7 @@ CTB is a separate SHA-256d PoW chain, not an ERC-20/BEP-20 token. No token contr
 - Maximum supply 85,000,000; mining allocation 55,000,000; locked Pioneer allocation 30,000,000. Issuance is not independently verified circulating supply.
 - [Website](https://golddtrader.com/ctbnetwork/mining/) · [Completed milestones](../../ROADMAP.md) · [Architecture](../../docs/ARCHITECTURE.md) · [Bitcoin comparison](../../docs/BITCOIN-COMPARISON.md).
 - [Node A health](https://golddtrader.com/ctb-mainnet/health) · [Node B health](https://mybirdfarm.com/ctb-mainnet/health). These are HTTP health interfaces, not a confirmed private load-balanced RPC service.
-- [Original project logo](../../assets/ctb-logo.jpg). Asset submission requires a verified 256 × 256 PNG and an approved native coin identity.
+- [Official 256 × 256 PNG logo](../../assets/ctb-logo-256.png) is now published in the CTB repository. Asset submission still requires an approved native coin identity.
 - Production source, transaction serialization/signing vectors, address derivation, fee/UTXO API, broadcast and explorer specifications require separate reproducible verification. Do not infer Bitcoin address compatibility from SHA-256d.
 
 ## Integration sequence
@@ -31,3 +31,5 @@ Trust Wallet's published criteria include 3–6 months of stable mainnet operati
 - https://coinmarketcap.com/request/
 
 No private keys, seed phrases, account credentials or personal data are included.
+
+The standalone [V7 validating-node preview](../../node-preview/README.md) is publicly available with matching release fingerprint and offline test evidence. It is not a substitute for Wallet Core integration or a verified load-balanced production RPC service.
