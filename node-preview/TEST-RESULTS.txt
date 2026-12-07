@@ -1,0 +1,13 @@
+test_independent_sync_and_extension (test_preview.PreviewTests.test_independent_sync_and_extension) ... VERIFIED_CHAIN http://127.0.0.1:41255 100 000004a2b1b899591ce1cc745f25e197052d44b1b99874a84f2cb1675bd2d998
+VERIFIED_CHAIN http://127.0.0.1:41255 131 000021ae72f6d05f8967d0c974541ee1990f1b685269e947a8b8f90c96c38480
+ok
+test_reject_tampered_block (test_preview.PreviewTests.test_reject_tampered_block) ... PEER_REJECTED http://127.0.0.1:41255 ValueError
+ok
+test_reject_wrong_release (test_preview.PreviewTests.test_reject_wrong_release) ... PEER_REJECTED http://127.0.0.1:41255 ValueError
+ok
+test_release (test_preview.PreviewTests.test_release) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.018s
+
+OK

@@ -1,0 +1,10 @@
+{
+  "network": "ctb-mainnet-v1",
+  "genesis": "009a0823e7d9e93fffb021a5c4b72246190d75862a9cd8af8918dafba8ec72a1",
+  "checkpoint": "0007b6b12560c11b99728115fd9c2964e2697d46fe504e336a14638db328c689",
+  "activation": 900,
+  "bridge": null,
+  "release_id": "d6a90a0423596441db04da9a5ab8b14df81dce13cf5f8e72be631f176340589a",
+  "baseline_height": 604,
+  "baseline_tip": "0000014bab7e570637b66b00e2b2d87e22e44d9dcde6b3c282ac5cc2bc2685ec"
+}
