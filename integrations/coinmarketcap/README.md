@@ -32,7 +32,7 @@ Official submission form: https://support.coinmarketcap.com/hc/en-us/requests/ne
 | Technical whitepaper | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/WHITEPAPER.md (updated implementation record; consult current roadmap for evidence) |
 | Node health | https://golddtrader.com/ctb-mainnet/health and https://mybirdfarm.com/ctb-mainnet/health |
 | Public explorer URL | Exact working explorer URL to be supplied and verified; health API is not an explorer |
-| Logo | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/assets/ctb-logo.jpg |
+| Logo | https://raw.githubusercontent.com/aictbnetwork-arch/CTB-Core/main/assets/ctb-logo-256.png |
 | Founder alias | Nexus.Zero |
 | Contact | Authorized project representative to enter working email and required contact information privately |
 
