@@ -1,4 +1,6 @@
-# Reference supply arithmetic
+# Historical reference supply arithmetic
+
+> This model is preserved for reproducibility. The current native-chain supply configuration and reported issuance at block 606 are recorded in [TOKENOMICS.md](../TOKENOMICS.md). The reference halving schedule is not evidence of the deployed long-term emission rule.
 
 This small executable model checks the proposed subsidy schedule. It is not a node, consensus implementation, wallet, mining software or on-chain proof of supply. Run with Python 3:
 
