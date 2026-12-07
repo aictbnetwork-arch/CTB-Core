@@ -1,9 +1,23 @@
-# Supply policy
+# CTB supply policy — 7 December 2026
 
-Maximum intended supply: **85,000,000 CTB**.
-- Pioneer reserve: 30,000,000 CTB.
-- PoW subsidy allocation: 55,000,000 CTB.
+**Completed — configured supply policy and reported native issuance**
 
-Proposed parameters: eight decimal places, 25 CTB initial block subsidy, halving every 1,100,000 blocks and 150-second target blocks. The ideal infinite geometric sum is 55 million CTB. Integer truncation results in a slightly smaller sum unless a reviewed terminal adjustment is specified. The implementation must enforce the cap and distinguish fees from newly issued coins.
+| Parameter | Value |
+|---|---:|
+| Maximum supply | 85,000,000 CTB |
+| Locked Pioneer reserve | 30,000,000 CTB |
+| PoW mining cap | 55,000,000 CTB |
+| Native decimals | 8 |
+| Current verified template subsidy | 25 CTB |
+| Issued at block 606 | 15,150 CTB |
+| Remaining mining capacity | 54,984,850 CTB |
 
-No discretionary issuance. Reserve custody, claims and treatment of unclaimed allocations must be documented before launch. A supply cap does not guarantee market value.
+Three project nodes reported matching chain state at height 606; native issuance increased by 50 CTB after V7 deployment. Issued units are not independently verified circulating supply. Pioneer accounting is separate from native mining.
+
+## Historical emission proposal
+
+The original reference model proposed 1,100,000-block halvings, 25 CTB initial subsidy and 150-second target blocks. Integer truncation results in slightly less than 55M CTB. This is historical reference arithmetic, not a claim that the final long-term emission schedule has been activated or audited. Any alternative must preserve the cap and reserve policy; fees are not new issuance. Reserve claims, unclaimed allocations and final long-term schedule require reviewed rules.
+
+[Completed milestones](ROADMAP.md) · [Reference arithmetic](reference/README.md)
+
+A supply cap does not guarantee price or market value.
