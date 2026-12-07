@@ -40,6 +40,9 @@ This chronological record contains completed milestones only. Completion refers 
 | 30 | Post-upgrade block template validation | Three nodes returned height 605 and 25 CTB reward |
 | 31 | **Post-upgrade real mining** | **Blocks 605–606; +50 CTB issued** |
 | 32 | **Post-upgrade synchronization** | **3/3 nodes reported the same height 606, tip and chainwork** |
+| 33 | Public technical documentation update | Whitepaper, tokenomics, consensus/mining specifications, security, architecture and Bitcoin comparison updated |
+| 34 | Trust Wallet preliminary inquiry | Integration dossier published and preliminary partnership email sent |
+| 35 | CoinMarketCap application preparation | Preview-listing dossier published; preparation milestone only |
 
 ## Network evidence — operator-reported snapshot
 
@@ -94,6 +97,9 @@ This chronological record contains completed milestones only. Completion refers 
 | 30 | Üç düğümde 605. blok şablonunun ve ödülünün doğrulanması |
 | 31 | **605 ve 606. gerçek blokların üretimi, 50 yeni CTB** |
 | 32 | **Üç düğümde 606. blok, tip ve chainwork eşitliği** |
+| 33 | Whitepaper, arz, konsensüs, madencilik, güvenlik ve karşılaştırma belgelerinin güncellenmesi |
+| 34 | Trust Wallet teknik dosyasının yayımlanması ve ön başvuru e-postasının gönderilmesi |
+| 35 | CoinMarketCap başvuru dosyasının hazırlanması ve yayımlanması |
 
 Bu belge yalnızca tamamlanan işlerin kapsamını kaydeder. Modül kurulumu, canlı finans hizmetinin tamamlandığı anlamına gelmez. Depodaki önceki referans prototipleri ile canlı V7 dağıtımı ayrıdır; operatör çıktıları bağımsız denetim değildir.
 
