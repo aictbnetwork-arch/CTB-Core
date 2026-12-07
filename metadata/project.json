@@ -2,22 +2,38 @@
   "name": "CTB Network",
   "symbol": "CTB",
   "founder": "Nexus.Zero",
-  "status": "pre-mainnet",
-  "networkType": "proposed-independent-layer-1",
+  "status": "early-mainnet",
+  "networkType": "independent-layer-1",
   "website": "https://golddtrader.com/ctbnetwork/mining/",
   "repository": "https://github.com/aictbnetwork-arch/CTB-Core",
   "social": {
     "x": "https://x.com/CTBNETWORKK",
     "telegram": "https://t.me/goldtradeofficall"
   },
-  "proposedMaximumSupply": 85000000,
   "pioneerAllocation": 30000000,
   "powAllocation": 55000000,
   "mainnetTarget": "2027-06-17",
-  "mainnetLive": false,
+  "mainnetLive": true,
   "contractAddress": null,
   "explorer": null,
   "rpc": null,
-  "genesisHash": null,
-  "verifiedCirculatingSupply": null
+  "genesisHash": "009a0823e7d9e93fffb021a5c4b72246190d75862a9cd8af8918dafba8ec72a1",
+  "verifiedCirculatingSupply": null,
+  "networkId": "ctb-mainnet-v1",
+  "consensus": "SHA-256d Proof of Work",
+  "maximumSupply": 85000000,
+  "reportedSnapshot": {
+    "date": "2026-12-07",
+    "height": 606,
+    "issued": 15150,
+    "observedMatchingNodes": 3
+  },
+  "validatingNodePreview": {
+    "status": "published-offline-tested",
+    "readOnly": true,
+    "release": "d6a90a0423596441db04da9a5ab8b14df81dce13cf5f8e72be631f176340589a",
+    "source": "https://github.com/aictbnetwork-arch/CTB-Core/tree/main/node-preview",
+    "download": "https://github.com/aictbnetwork-arch/CTB-Core/raw/main/releases/CTB-Full-Node-V7-Preview.zip"
+  },
+  "logo": "https://raw.githubusercontent.com/aictbnetwork-arch/CTB-Core/main/assets/ctb-logo-256.png"
 }
