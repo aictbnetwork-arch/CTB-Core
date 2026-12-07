@@ -1,4 +1,6 @@
-# Initial threat model
+# Threat model and completed safeguards
+
+Updated 7 December 2026. Reported operational safeguards include SHA-256d PoW and chainwork processing, encrypted local wallet storage, signed native transactions, chain/database backups, AutoSync/Fork Guardian deployment and matching V7 chain state on three project nodes. See [completed evidence](../ROADMAP.md). These facts do not close the risk register or constitute independent adversarial testing.
 | Risk | Acceptance evidence |
 |---|---|
 | Consensus divergence | Cross-platform deterministic test vectors |
