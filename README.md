@@ -23,6 +23,12 @@ CTB is an independent SHA-256d Proof-of-Work Layer 1 blockchain. The early produ
 | Post-V7 mining | Blocks 605–606, 50 CTB newly issued |
 | Native signed transfer | Reported confirmed at block 502 |
 
+## Run your own CTB validating node
+
+[Download V7 node preview](releases/CTB-Full-Node-V7-Preview.zip) · [Source code and installation](node-preview/README.md) · [SHA-256 checksum](releases/CTB-Full-Node-V7-Preview.sha256)
+
+The MIT-licensed read-only preview uses the matching V7 consensus rules and an independent chain database. Offline tests passed; public internet synchronization by an independent operator is not yet verified. The preview has no mining, transaction submission or automatic peer discovery.
+
 ## Explore CTB
 
 | Document | Contents |
@@ -30,7 +36,6 @@ CTB is an independent SHA-256d Proof-of-Work Layer 1 blockchain. The early produ
 | [Completed roadmap](ROADMAP.md) | Chronological record of delivered milestones and acceptance evidence |
 | [System architecture](docs/ARCHITECTURE.md) | Diagrams of native mining, wallet, nodes, ledger, supply and installed V7 modules |
 | [CTB vs Bitcoin](docs/BITCOIN-COMPARISON.md) | Detailed technical comparison, logos and architecture diagrams |
-| [Türkçe](docs/README.tr.md) | Turkish project overview |
 | [Trust Wallet integration dossier](integrations/trust-wallet/README.md) | Native-chain preliminary inquiry and documentation |
 | [CoinMarketCap listing dossier](integrations/coinmarketcap/README.md) | Prepared preview-listing information |
 | [Public integration record](docs/INTEGRATIONS.md) | Application preparation and outreach |
@@ -68,4 +73,4 @@ CTB has its own genesis, native issuance and fixed maximum supply policy, rather
 - [Historical local PoW prototype](devnet/README.md)
 - [Historical TITAN Miner developer preview](miner/README.md)
 
-These foundation documents and historical prototypes may describe earlier design stages. They are not the deployed V7 production source. This update publishes documentation and reported acceptance evidence, not an independent audit or a production-source release. No price, returns, liquidity or absolute security guarantees.
+These foundation documents and historical prototypes may describe earlier design stages. They are not the deployed V7 production source. The separate node-preview directory now contains a matching V7 validating-node source distribution. This is a read-only preview, not a production security audit. No price, returns, liquidity or absolute security guarantees.
