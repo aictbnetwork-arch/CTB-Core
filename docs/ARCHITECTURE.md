@@ -1,14 +1,14 @@
 <p align="center"><img src="../assets/ctb-logo.jpg" width="130" alt="CTB Network logo"></p>
 
-# CTB Network — System architecture / Sistem mimarisi
+# CTB Network — System architecture
 
 **CTBV7 · 7 December 2026 · confirmed project snapshot at block 606**
 
-## 1. Operational native blockchain / Çalışan yerel blockchain
+## 1. Operational native blockchain
 
 ```mermaid
 flowchart TB
-    U["👤 CTB user / Kullanıcı"] --> W["🔐 Encrypted CTB wallet"]
+    U["👤 CTB user"] --> W["🔐 Encrypted CTB wallet"]
     W --> S["✍️ Local transaction signer"]
     S --> T["📨 Signed CTB transaction"]
     M["⛏️ Windows Solo Mining"] --> N["🖥️ Windows CTB node"]
@@ -33,17 +33,17 @@ flowchart TB
 
 The arrows are a logical system schematic, not a live network topology capture. Matching node tips establish observed agreement, not separate ownership or proven decentralized operation.
 
-| Layer / Katman | Function / İşlev |
+| Layer | Function |
 |---|---|
-| Wallet and signer / Cüzdan ve imzalayıcı | Personal address, encrypted key storage, signed native CTB transfers |
-| Mining / Madencilik | SHA-256d nonce search and block template processing |
-| Consensus / Konsensüs | Target checks, chainwork and native transaction validation |
-| Network / Ağ | Windows, GoldDTrader and MyBirdFarm node services and block synchronization |
-| Ledger / Defter | Persistent block history, balances and native issuance |
-| Query / Sorgu | Block, health and balance APIs |
-| Operations / Operasyon | AutoSync, Fork Guardian and backups |
+| Wallet and signer | Personal address, encrypted key storage, signed native CTB transfers |
+| Mining | SHA-256d nonce search and block template processing |
+| Consensus | Target checks, chainwork and native transaction validation |
+| Network | Windows, GoldDTrader and MyBirdFarm node services and block synchronization |
+| Ledger | Persistent block history, balances and native issuance |
+| Query | Block, health and balance APIs |
+| Operations | AutoSync, Fork Guardian and backups |
 
-## 2. Supply architecture / Arz mimarisi
+## 2. Supply architecture
 
 ```mermaid
 flowchart TD
@@ -59,7 +59,7 @@ flowchart TD
 
 The figures are native-chain issuance and allocation figures, not market capitalization or circulating supply estimates.
 
-## 3. V7 installed software map / Kurulan V7 yazılım şeması
+## 3. V7 installed software map
 
 ```mermaid
 flowchart TB
@@ -79,7 +79,7 @@ flowchart TB
 
 This diagram is a **software installation inventory**, not a representation of live financial execution. It records the completed deployment of the named files, without claiming that all module functions are operational.
 
-## 4. Native transaction and block lifecycle / İşlem ve blok yaşam döngüsü
+## 4. Native transaction and block lifecycle
 
 ```mermaid
 sequenceDiagram
@@ -114,3 +114,17 @@ sequenceDiagram
 [Completed milestones](../ROADMAP.md) · [Bitcoin comparison](BITCOIN-COMPARISON.md)
 
 The CTB logo is the repository's existing project logo; module pictograms are schematic labels. The diagrams describe project-reported operation and installed software, not an independent security audit or a publication of the production source.
+
+## 6. Independent validating-node preview
+
+```mermaid
+flowchart LR
+    A[GoldDTrader HTTPS seed] --> V[Independent V7 verifier]
+    B[MyBirdFarm HTTPS seed] --> V
+    P[Operator-selected compatible HTTPS peer] --> V
+    V --> C[Local PoW and transaction validation]
+    C --> D[Independent SQLite blockchain]
+    D --> Q[Local read-only API]
+```
+
+[Download](../releases/CTB-Full-Node-V7-Preview.zip) · [Source and installation](../node-preview/README.md). This is a read-only preview with offline acceptance tests; the diagram does not claim observed independent internet peers or unrestricted P2P gossip.
