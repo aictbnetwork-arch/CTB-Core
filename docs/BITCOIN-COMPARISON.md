@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/ctb-logo.jpg" width="100" alt="CTB Network logo"> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg" width="100" alt="Bitcoin logo"></p>
 
-# CTB Network vs Bitcoin — Technical comparison / Teknik karşılaştırma
+# CTB Network vs Bitcoin — Technical comparison
 
 **CTB snapshot: 7 December 2026 · CTBV7 · block 606**
 
@@ -8,7 +8,7 @@ Bitcoin is the established reference for decentralized proof-of-work money. CTB 
 
 ## 1. Protocol comparison
 
-| Property / Özellik | Bitcoin (BTC) | CTB Network (CTB) |
+| Property | Bitcoin (BTC) | CTB Network (CTB) |
 |---|---|---|
 | Network origin | 2009 | Early production activation reported 5 Dec 2026 |
 | Independent blockchain | Yes | Yes, project-reported native chain |
@@ -32,7 +32,7 @@ Bitcoin is the established reference for decentralized proof-of-work money. CTB 
 | Base-layer built-in exchange | No native order-book/AMM consensus | V7 order and pool module deployment documented; this is not evidence of live exchange functionality |
 | Native external-asset bridge | Not a Bitcoin base-layer function | V7 bridge module deployment documented; no live bridge functionality claimed |
 
-## 2. What makes CTB different? / CTB'nin farkı nedir?
+## 2. What makes CTB different?
 
 **Independent chain, not a token.** CTB has a separate Genesis, native block issuance and its own ledger. Its project-reported native mining and signed transfers are not transactions on Bitcoin, Ethereum or BNB Chain.
 
@@ -72,14 +72,6 @@ pie title CTB maximum supply allocation
     "PoW mining allocation — 55M" : 55
     "Locked Pioneer allocation — 30M" : 30
 ```
-
-## 5. Türkçe değerlendirme
-
-CTB, Bitcoin'in bağımsız PoW blockchain yaklaşımından yararlanır fakat ayrı bir Genesis, ayrı yerel para birimi ve farklı arz dağılımına sahiptir. 150 saniyelik hedef blok süresi, Bitcoin'in 600 saniyelik hedefinin dörtte biridir; bu gerçek ağ hızı veya güvenlik üstünlüğü anlamına gelmez.
-
-CTB'nin tamamlanmış farklılıkları; bağımsız yerel zincir, kendi madencilik ödülü, 85 milyon arz politikası, şifreli cüzdan, Windows Solo Mining ve üç düğümde doğrulanan V7 sonrası blok üretimidir. V7 yazılım modüllerinin kurulması da mimari farktır; canlı finans fonksiyonlarıyla eş tutulmaz.
-
-Bitcoin'in ağ güvenliği, bağımsız düğüm ekosistemi, hash gücü, tarihsel dayanıklılığı ve benimsenmesi CTB'nin erken döneminden çok daha olgundur. CTB'nin farklı olması Bitcoin'den daha güvenli, hızlı veya değerli olduğunun kanıtı değildir.
 
 ## Sources and evidence
 
