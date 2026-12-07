@@ -29,7 +29,7 @@ Official submission form: https://support.coinmarketcap.com/hc/en-us/requests/ne
 | GitHub | https://github.com/aictbnetwork-arch/CTB-Core |
 | Public technical evidence | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/ROADMAP.md |
 | Architecture | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/docs/ARCHITECTURE.md |
-| Foundation whitepaper | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/WHITEPAPER.md (historical design; consult current roadmap for implementation) |
+| Technical whitepaper | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/WHITEPAPER.md (updated implementation record; consult current roadmap for evidence) |
 | Node health | https://golddtrader.com/ctb-mainnet/health and https://mybirdfarm.com/ctb-mainnet/health |
 | Public explorer URL | Exact working explorer URL to be supplied and verified; health API is not an explorer |
 | Logo | https://github.com/aictbnetwork-arch/CTB-Core/blob/main/assets/ctb-logo.jpg |
