@@ -1,52 +1,68 @@
-<p align="center"><img src="assets/ctb-logo.jpg" width="120" alt="CTB Network logo"></p>
+<p align="center"><img src="assets/ctb-logo.jpg" width="140" alt="CTB Network logo"></p>
 
-# CTB Network — Foundation
-**Founded under the name Nexus.Zero · Security first · Verify the code**
+# CTB Network
+**Independent Blockchain · Real Mining · Nexus.Zero**
 
-CTB is a pre-mainnet independent Layer 1 blockchain project. This repository contains its initial public design documents, a supply arithmetic reference and an experimental local proof-of-work block validator. It is not a production blockchain or wallet.
+CTB is an independent SHA-256d Proof-of-Work Layer 1 blockchain. The early production network was activated on 5 December 2026. CTBV7 was deployed to three observed nodes on 7 December, with real native block production continuing after the upgrade.
 
-| Specification | Design target |
+## Completed network milestones
+
+**Project-reported snapshot — 7 December 2026**
+
+| Metric | Reported value |
 |---|---|
-| Consensus | Proof of Work |
-| Mining candidate | RandomX |
+| Network | ctb-mainnet-v1 |
+| Consensus | SHA-256d Proof of Work |
 | Maximum supply | 85,000,000 CTB |
-| Pioneer allocation | 30,000,000 CTB |
-| PoW allocation | 55,000,000 CTB |
-| Target block interval | 150 seconds (proposed) |
-| Mainnet target | 17 June 2027, subject to readiness and security review |
+| PoW cap | 55,000,000 CTB |
+| Locked Pioneer reserve | 30,000,000 CTB |
+| Block height | 606 |
+| Native issued amount | 15,150 CTB |
+| Block subsidy | 25 CTB |
+| Synchronized nodes | 3 / 3 observed |
+| Post-V7 mining | Blocks 605–606, 50 CTB newly issued |
+| Native signed transfer | Reported confirmed at block 502 |
 
-## Project status
-- Completed in this release: initial public documentation and reference supply arithmetic.
-- Existing Pioneer program: off-chain reward accounting, not blockchain mining.
-- Development roadmap: CTB Core, TITAN, wallet, testnet, independent audit, migration and mainnet. Core development has begun with a local-only prototype; the full network, RandomX, transfers and mainnet are not delivered.
+## Explore CTB
 
-## Documents
-[Technical design](WHITEPAPER.md) · [Roadmap](ROADMAP.md) · [Supply policy](TOKENOMICS.md) · [Security](SECURITY.md) · [Manifesto](MANIFESTO.md) · [Founder](FOUNDER.md) · [Türkçe](docs/README.tr.md)
+| Document | Contents |
+|---|---|
+| [Completed roadmap](ROADMAP.md) | Chronological record of delivered milestones and acceptance evidence |
+| [System architecture](docs/ARCHITECTURE.md) | Diagrams of native mining, wallet, nodes, ledger, supply and installed V7 modules |
+| [CTB vs Bitcoin](docs/BITCOIN-COMPARISON.md) | Detailed technical comparison, logos and architecture diagrams |
+| [Türkçe](docs/README.tr.md) | Turkish project overview |
 
-Project website: https://golddtrader.com/ctbnetwork/mining/
+```mermaid
+flowchart LR
+    W["🔐 CTB wallet"] --> N["⛓️ CTB node"]
+    M["⛏️ SHA-256d miner"] --> N
+    N <--> G["🌐 GoldDTrader"]
+    N <--> B["🌐 MyBirdFarm"]
+    N --> L["📚 Native CTB ledger"]
+    classDef ctb fill:#123d31,stroke:#d4af37,color:#fff
+    class W,N,M,G,B,L ctb
+```
 
-No guaranteed price, returns or absolute security. Technical claims require reproducible evidence.
+## Why CTB is different
 
-## Developer resources
+CTB has its own genesis, native issuance and fixed maximum supply policy, rather than operating as a token on an existing chain. It combines native PoW mining, local key custody, a desktop node and web-wallet deployment. The installed V7 module architecture adds a distinct software direction; installation is not evidence of live financial execution.
+
+[Project website](https://golddtrader.com/ctbnetwork/mining/) · [GoldDTrader node health](https://golddtrader.com/ctb-mainnet/health) · [MyBirdFarm node health](https://mybirdfarm.com/ctb-mainnet/health)
+
+## Foundation documents and historical developer resources
+
+[Technical design](WHITEPAPER.md) · [Supply policy](TOKENOMICS.md) · [Security](SECURITY.md) · [Manifesto](MANIFESTO.md) · [Founder](FOUNDER.md)
+
 - [Consensus draft](specs/CTB-0001-consensus.md)
 - [Native mining design](specs/CTB-0002-mining.md)
-- [Pioneer migration](specs/CTB-0003-pioneer-migration.md)
+- [Pioneer migration design](specs/CTB-0003-pioneer-migration.md)
 - [Supply reference and tests](reference/README.md)
 - [Testnet and node plan](docs/TESTNET.md)
-- [Mainnet readiness](docs/MAINNET-CHECKLIST.md)
+- [Mainnet readiness checklist](docs/MAINNET-CHECKLIST.md)
 - [Threat model](docs/THREAT-MODEL.md)
 - [Public identity and integrations](docs/INTEGRATIONS.md)
 - [Pioneer platform and media](docs/PIONEER.md)
+- [Historical local PoW prototype](devnet/README.md)
+- [Historical TITAN Miner developer preview](miner/README.md)
 
-Run reference tests: `python -m unittest discover -s reference -v`.
-
-## Core development — 0.0.1
-[Local proof-of-work prototype](devnet/README.md): real hash search and local subsidy-only block validation using a temporary SHA-256d development backend. No real-value coins or network deployment.
-
-```sh
-python -m devnet --blocks 3
-python -m unittest discover -s devnet/tests -v
-```
-
-## CTB TITAN Miner — developer preview
-[Source code and usage](miner/README.md): opt-in local CPU miner, real measured hash rate, bounded sessions, three duty-cycle modes and a desktop dashboard. No real CTB rewards, native RandomX or public network yet.
+These foundation documents and historical prototypes may describe earlier design stages. They are not the deployed V7 production source. This update publishes documentation and reported acceptance evidence, not an independent audit or a production-source release. No price, returns, liquidity or absolute security guarantees.
