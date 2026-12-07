@@ -1,2 +1,6 @@
 # CTB media
-ctb-logo.jpg is an 80 × 80 pixel derivative of the supplied official project emblem for the repository header. A full-resolution original and verified public Pioneer screenshots are pending upload. No third-party wallet or exchange endorsement is implied.
+
+- [Official 256 × 256 PNG logo](ctb-logo-256.png) — prepared from the project wallet logo for integration use.
+- [Original repository header derivative](ctb-logo.jpg) — retained for historical continuity.
+
+No third-party wallet or exchange endorsement or listing approval is implied.
