@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/ctb-logo.jpg" width="110" alt="CTB Network logo"></p>
 
-# CTB Network — Completed milestones / Tamamlanan çalışmalar
+# CTB Network — Completed milestones
 
 **Nexus.Zero · CTBV7 · 7 December 2026 · Block 606**
 
@@ -43,6 +43,7 @@ This chronological record contains completed milestones only. Completion refers 
 | 33 | Public technical documentation update | Whitepaper, tokenomics, consensus/mining specifications, security, architecture and Bitcoin comparison updated |
 | 34 | Trust Wallet preliminary inquiry | Integration dossier published and preliminary partnership email sent |
 | 35 | CoinMarketCap application preparation | Preview-listing dossier published; preparation milestone only |
+| 36 | Independent V7 validating-node preview publication | MIT-licensed source, downloadable archive, matching release fingerprint and four passing offline tests; live public peer acceptance not established |
 
 ## Network evidence — operator-reported snapshot
 
@@ -61,46 +62,4 @@ This chronological record contains completed milestones only. Completion refers 
 
 [GoldDTrader health](https://golddtrader.com/ctb-mainnet/health) · [MyBirdFarm health](https://mybirdfarm.com/ctb-mainnet/health)
 
-## Türkçe — tamamlanan çalışmalar
-
-| Sıra | Tamamlanan aşama |
-|---:|---|
-| 1 | Proje kimliği, CTB logosu, Nexus.Zero ve kamuya açık teknik belgeler |
-| 2 | Bağımsız Layer 1, SHA-256d PoW ve sekiz ondalıklı yerel CTB |
-| 3 | 85 milyon üst sınır, 55 milyon madencilik sınırı, 30 milyon kilitli Pioneer rezervi |
-| 4 | Pioneer web platformu ve ilk madencilik paneli kurulumu; eski ödüller zincir dışıdır |
-| 5 | MySQL yedeği ve 26 tablo kontrolü |
-| 6 | Yerel PoW prototipi, gerçek hash araması ve blok doğrulama |
-| 7 | Aday ağ, Genesis, blok deposu, madencilik ve imzalı transfer |
-| 8 | Nonce, hedef/hash kontrolü, chainwork ve blok şablonları |
-| 9 | 25 CTB blok ödülü ve arz parametreleri |
-| 10 | UTXO, imzalı yerel işlemler, TXID ve işlem kabulü |
-| 11 | 5 Aralık erken Mainnet aktivasyonu ve zincir geçmişinin korunması |
-| 12 | GoldDTrader düğümü |
-| 13 | MyBirdFarm düğümü ve HTTP erişim düzeltmesi |
-| 14 | Halka açık madencilik izni ve gerçek blok üretimi |
-| 15 | Windows yerel düğümü ve Solo Mining |
-| 16 | Kişisel adres, şifreli cüzdan ve yerel imzalayıcı |
-| 17 | Zincir dışa aktarma, kaynak ve veritabanı yedekleri |
-| 18 | AutoSync ve Fork Guardian görevlerinin kurulumu |
-| 19 | 502. blokta imzalı CTB transferi |
-| 20 | Ethereum/TRON hedefli köprü kaynaklarının yerel derlemesi |
-| 21 | 1/1 doğrulayıcı yapılandırmasının hazırlanması |
-| 22 | V7 Windows ve cPanel kurucuları, ortak manifest |
-| 23 | Windows V7 kurulumu ve yedekleme |
-| 24 | GoldDTrader V7 kurulumu, Node.js ve cPanel kilit sorunlarının giderilmesi |
-| 25 | GoldDTrader birleşik web cüzdanı dosyalarının kurulumu |
-| 26 | MyBirdFarm V7 kurulumu ve yeniden başlatma |
-| 27 | V7 varlık, emir, havuz, fiyat ve köprü modüllerinin kurulumu |
-| 28 | Üç düğümde ortak V7 sürüm yapılandırması |
-| 29 | 604. blok geçmişinin korunması |
-| 30 | Üç düğümde 605. blok şablonunun ve ödülünün doğrulanması |
-| 31 | **605 ve 606. gerçek blokların üretimi, 50 yeni CTB** |
-| 32 | **Üç düğümde 606. blok, tip ve chainwork eşitliği** |
-| 33 | Whitepaper, arz, konsensüs, madencilik, güvenlik ve karşılaştırma belgelerinin güncellenmesi |
-| 34 | Trust Wallet teknik dosyasının yayımlanması ve ön başvuru e-postasının gönderilmesi |
-| 35 | CoinMarketCap başvuru dosyasının hazırlanması ve yayımlanması |
-
-Bu belge yalnızca tamamlanan işlerin kapsamını kaydeder. Modül kurulumu, canlı finans hizmetinin tamamlandığı anlamına gelmez. Depodaki önceki referans prototipleri ile canlı V7 dağıtımı ayrıdır; operatör çıktıları bağımsız denetim değildir.
-
-[System architecture / Sistem şeması](docs/ARCHITECTURE.md) · [Bitcoin comparison / BTC karşılaştırması](docs/BITCOIN-COMPARISON.md)
+[System architecture](docs/ARCHITECTURE.md) · [Bitcoin comparison](docs/BITCOIN-COMPARISON.md)
