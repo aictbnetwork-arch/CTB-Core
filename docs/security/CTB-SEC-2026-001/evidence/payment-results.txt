@@ -1,0 +1,17 @@
+test_allowed_amounts (__main__.TestOrders.test_allowed_amounts) ... ok
+test_atomic_advance (__main__.TestOrders.test_atomic_advance) ... ok
+test_bsc_precision (__main__.TestOrders.test_bsc_precision) ... ok
+test_duplicate (__main__.TestOrders.test_duplicate) ... ok
+test_exact_credit (__main__.TestOrders.test_exact_credit) ... ok
+test_native_review (__main__.TestOrders.test_native_review) ... ok
+test_no_order (__main__.TestOrders.test_no_order) ... ok
+test_old_block (__main__.TestOrders.test_old_block) ... ok
+test_one_pending (__main__.TestOrders.test_one_pending) ... ok
+test_wrong_amount (__main__.TestOrders.test_wrong_amount) ... ok
+test_wrong_owner (__main__.TestOrders.test_wrong_owner) ... ok
+test_wrong_sender (__main__.TestOrders.test_wrong_sender) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.197s
+
+OK

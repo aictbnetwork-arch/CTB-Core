@@ -1,0 +1,6 @@
+PASS historical and new 20+5 CTB reward, validated PoW
+PASS automatic fixed USDT credits with mock finalized receipts, sender binding, duplicate/replay rejection, cursor recovery
+PASS real signed CTB purchase, existing reserve, fee and supply conservation, restart/rebroadcast idempotency, confirmation
+PASS local WSGI signed wallet API, no public credit route, replay and wrong-signer rejection
+PASS RPC config and probe plumbing (mock responses)
+LOCAL_CORE_PASS: external recovery and RPC fixtures only; no mobile UI or live deployment.

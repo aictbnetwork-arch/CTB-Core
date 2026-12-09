@@ -1,0 +1,32 @@
+test_01_genesis (__main__.Audit.test_01_genesis) ... ok
+test_02_valid_pow (__main__.Audit.test_02_valid_pow) ... ok
+test_03_wrong_genesis (__main__.Audit.test_03_wrong_genesis) ... ok
+test_04_parent (__main__.Audit.test_04_parent) ... ok
+test_05_wrong_network (__main__.Audit.test_05_wrong_network) ... ok
+test_06_difficulty (__main__.Audit.test_06_difficulty) ... ok
+test_07_reserve (__main__.Audit.test_07_reserve) ... ok
+test_08_future (__main__.Audit.test_08_future) ... ok
+test_09_invalid_pow (__main__.Audit.test_09_invalid_pow) ... ok
+test_10_excess_reward (__main__.Audit.test_10_excess_reward) ... ok
+test_11_checkpoint (__main__.Audit.test_11_checkpoint) ... ok
+test_12_mainnet_parent (__main__.Audit.test_12_mainnet_parent) ... ok
+test_13_valid_transfer (__main__.Audit.test_13_valid_transfer) ... ok
+test_14_double_spend (__main__.Audit.test_14_double_spend) ... ok
+test_15_overspend (__main__.Audit.test_15_overspend) ... ok
+test_16_tamper_signature (__main__.Audit.test_16_tamper_signature) ... ok
+test_17_wrong_owner (__main__.Audit.test_17_wrong_owner) ... ok
+test_18_duplicate_input (__main__.Audit.test_18_duplicate_input) ... ok
+test_19_immature_reward (__main__.Audit.test_19_immature_reward) ... ok
+test_20_domain_replay (__main__.Audit.test_20_domain_replay) ... ok
+test_21_message_tamper (__main__.Audit.test_21_message_tamper) ... ok
+test_22_encrypted_wallet (__main__.Audit.test_22_encrypted_wallet) ... ok
+test_23_oracle_valid (__main__.Audit.test_23_oracle_valid) ... ok
+test_24_oracle_one_signer (__main__.Audit.test_24_oracle_one_signer) ... ok
+test_25_oracle_duplicate_signer (__main__.Audit.test_25_oracle_duplicate_signer) ... ok
+test_26_oracle_stale (__main__.Audit.test_26_oracle_stale) ... ok
+test_27_oracle_tamper (__main__.Audit.test_27_oracle_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.447s
+
+OK

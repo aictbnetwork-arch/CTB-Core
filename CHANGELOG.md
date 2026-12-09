@@ -1,5 +1,13 @@
 # Changelog
 
+## CTBV8 engineering and security verification — 2026-12-09
+- Record V8 active on both observed web nodes at height 1,259 and a historical dual-signature Oracle publication.
+- Record Android version 1071 signed release installation and version 1072 source update with backup and no reported ledger or consensus changes.
+- Publish CTB-SEC-2026-001: 27 local security checks, 12 fixed payment tests, five integration groups and 140 syntax checks passed in recorded test environments.
+- Publish English report, recorded logs, signed manifest and public verification key; see [report and evidence](docs/security/CTB-SEC-2026-001/README.md).
+- Extend [roadmap](ROADMAP.md) with separately labelled pending production verification and development work.
+- No claim of independent audit certification, production payment completion or fully verified decentralization.
+
 ## CTBV7 validating-node preview — 2026-12-07
 - Publish native V7 source, matching consensus release fingerprint and MIT license for the standalone preview.
 - Add independent local chain database, explicitly configured peer synchronization and read-only APIs.
